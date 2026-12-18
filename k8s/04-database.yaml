@@ -15,6 +15,7 @@ spec:
       labels:
         app: postgres
     spec:
+      automountServiceAccountToken: false
       containers:
         - name: postgres
           image: postgres:16-alpine
@@ -27,9 +28,11 @@ spec:
                 name: bookstore-secret
           resources:
             requests:
+              ephemeral-storage: "128Mi"
               cpu: 100m
               memory: 128Mi
             limits:
+              ephemeral-storage: "1Gi"
               cpu: 500m
               memory: 512Mi
           readinessProbe:

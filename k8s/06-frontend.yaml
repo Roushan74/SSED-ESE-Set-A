@@ -13,6 +13,7 @@ spec:
       labels:
         app: frontend
     spec:
+      automountServiceAccountToken: false
       containers:
         - name: frontend
           image: kumarroushan18/bookstore-frontend:1.0.0
@@ -20,9 +21,11 @@ spec:
             - containerPort: 80
           resources:
             requests:
+              ephemeral-storage: "128Mi"
               cpu: 50m
               memory: 64Mi
             limits:
+              ephemeral-storage: "1Gi"
               cpu: 200m
               memory: 128Mi
 ---
