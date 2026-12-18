@@ -1,3 +1,5 @@
+> **Note:** The complete project implementation and documentation for Q1 and Q2 are provided below the original question paper in this README.
+
 # SET A — ESE Question Paper SSED (AI316B)
 
 ## Task: Deployment of Fullstack Applications in Kubernetes
